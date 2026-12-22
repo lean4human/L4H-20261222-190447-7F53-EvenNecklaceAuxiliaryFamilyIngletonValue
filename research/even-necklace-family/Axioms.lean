@@ -1,0 +1,10 @@
+import FineEntropy
+#print axioms NecklaceFamily.extends_necklace
+#print axioms NecklaceFamily.offset_cancel_mod
+#print axioms NecklaceFamily.offset_adjacent_mod
+#print axioms NecklaceFamily.familyLaw_eq_pushMass
+#print axioms NecklaceFamily.entropy_fine_projections
+#print axioms NecklaceFamily.sampling_entropy
+#print axioms NecklaceFamily.family_base_entropies
+#print axioms NecklaceFamily.objective_of_entropy_sums
+#print axioms NecklaceFamily.family_objective_of_mixed_entropies
